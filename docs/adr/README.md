@@ -231,3 +231,4 @@ Regras:
 | [0166](0166-horas-no-relatorio-de-status.md) | Horas do projeto no relatório de status | aceita | 2026-11-19 |
 | [0167](0167-dia-da-conclusao-informado.md) | Dia da conclusão e do marco atingido informado por quem conclui | aceita | 2026-11-20 |
 | [0168](0168-visual-do-relatorio-de-status.md) | Visual do modelo padrão do relatório de status, com a marca e as cores da instalação | aceita | 2026-11-22 |
+| [0169](0169-ambiente-de-desenvolvimento-gratuito.md) | Ambiente de desenvolvimento gratuito no Azure: App Service F1, oferta gratuita do Azure SQL e processos em espera sem uso | proposta | 2026-12-03 |
