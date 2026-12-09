@@ -16,7 +16,7 @@ Até aqui, a demonstração roda no computador de Marcelo: o banco no Docker, a 
 
 - O sistema de verdade, com tudo funcionando, não uma cópia das telas.
 - Poucos passos para Marcelo, de qualquer computador, só com o navegador.
-- Sem custo além das cotas gratuitas, e sem recursos do empregador (ADR-0002).
+- Sem custo além das cotas gratuitas, e sem recursos de terceiros (ADR-0002).
 - Nenhum segredo no repositório (ADR-0052): nem a senha do banco local nem a chave do Syncfusion.
 - Só dados fictícios, nunca a produção (ADR-0078, ADR-0089).
 - Nada muda na aplicação nem na verificação do PR.

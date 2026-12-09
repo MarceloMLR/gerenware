@@ -69,9 +69,9 @@ As 50 changes do OpenSpec que constroem a v1, em 10 grupos, na ordem em que são
 | 14. Aprimoramento do Gantt 1 (v2) | 6 | 6 |
 | 15. Aprimoramento do Gantt 2 (v2) | 6 | 6 |
 | 16. Tarefas (v2) | 4 | 4 |
-| 17. Rebranding GerenWare (v2) | 9 | 9 |
+| 17. Rebranding GerenWare (v2) | 10 | 9 |
 | 18. Status do projeto (v2) | 7 | 5 |
-| **Total** | **149** | **147** |
+| **Total** | **150** | **147** |
 
 ## 1. Fundação
 
@@ -311,6 +311,7 @@ Referência visual: o manual de identidade visual da GerenWare (https://claude.a
 | Marca-6.1 | `nome-do-cofre-gerenware` | O nome curto do Terraform com `gw`, como a conta do estado: o Key Vault de cada ambiente passa a ser `kv-gw<instalação><ambiente>`, que a recriação do `dev` pede porque o cofre antigo, `kv-fpmlrdev`, fica 7 dias na exclusão reversível | 0053, 0162 | Concluída |
 | Marca-7 | `repositorio-gerenware` | O repositório no GitHub renomeado para `gerenware`, com a credencial federada do deploy, o ambiente do GitHub e o Codespaces atualizados | 0055, 0113, 0115, 0163 | Concluída (falta renomear o repositório no GitHub) |
 | Marca-8 | `documentacao-gerenware` | README, discovery, apresentação, guias de instalação e de demonstração, glossário, custos, `CLAUDE.md` e `openspec/config.yaml` com o nome e o visual novos; o histórico fica com o nome antigo | 0001, 0159 | Concluída |
+| Marca-9 | `readme-vitrine` | O README como vitrine do projeto pessoal (o problema, o que faz, as telas, como foi construído, a arquitetura e os direitos reservados), as decisões principais no índice dos ADRs e os ADRs e documentos sem referências a terceiros, a pedido de Marcelo | 0001, 0002 | PR aberto |
 
 ## 18. Status do projeto
 
