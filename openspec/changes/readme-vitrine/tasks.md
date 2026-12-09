@@ -5,7 +5,7 @@
 - [x] 1.1 Gerar as imagens das telas em `docs/imagens/` a partir das capturas da demonstração (dados fictícios): as do computador em JPEG de 1600 px, com a barra de janela e a borda, e a do celular em PNG, com a moldura dos aparelhos. Verificar pelo tamanho de cada arquivo (até 350 KB) e abrindo cada imagem.
 - [x] 1.2 Reescrever o `README.md`:
   - a logo com `<picture>` para os temas claro e escuro, e os badges;
-  - o problema, as funcionalidades, como foi construído (com os números do repositório) e a arquitetura (com um diagrama Mermaid);
+  - o problema, as funcionalidades, como foi construído (com os números do repositório) e a arquitetura (com um diagrama em imagem, nos temas claro e escuro);
   - como rodar na máquina, a documentação e os direitos reservados.
   - Verificar pelos links relativos, que existem no repositório, e pelos números, conferidos com o repositório.
 
