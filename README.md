@@ -100,7 +100,7 @@ O GerenWare foi desenvolvido com **Spec-Driven Development**, usando o [OpenSpec
 3. O agente implementa em fatias pequenas, com os testes de cada cenário, e abre o pull request.
 4. O pull request só entra com o build sem avisos, os testes, a formatação, o lint e as specs aprovados no CI, e com a revisão de Marcelo.
 
-| Em números | |
+| Indicador | Número |
 | --- | --- |
 | Decisões registradas (ADR) | 168, com as [principais](docs/adr/README.md#decisões-principais) num índice |
 | Mudanças entregues pelo OpenSpec | 148 |
@@ -110,15 +110,12 @@ O GerenWare foi desenvolvido com **Spec-Driven Development**, usando o [OpenSpec
 
 ## Arquitetura
 
-```mermaid
-flowchart LR
-  B["Navegador<br/>React + TypeScript"] -- "cookie de sessão (BFF)" --> API["API ASP.NET Core<br/>monolito modular"]
-  API --> DB[("Azure SQL<br/>um schema por módulo")]
-  API -- "Microsoft Graph" --> M365["Microsoft 365<br/>Entra ID · SharePoint · Exchange · Teams"]
-  API --> SIG["Assinatura eletrônica<br/>provedor trocável"]
-  API --> MON["Application Insights<br/>OpenTelemetry"]
-  GH["GitHub Actions"] -- "Terraform + publicação" --> API
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/arquitetura-escuro.png">
+    <img src="docs/imagens/arquitetura.png" alt="Arquitetura: o navegador e o Teams falam com o App Service, um monolito modular com 12 módulos, que usa o Azure SQL, o Key Vault e o Application Insights, conversa com o Microsoft 365 e o provedor de assinatura, e é publicado pelo GitHub Actions" width="900">
+  </picture>
+</p>
 
 - **Monolito modular** com Clean Architecture em cada módulo (Domain, Application, Infrastructure e Endpoints). Os módulos conversam só por contratos, e cada um é dono das próprias tabelas.
 - **Microsoft 365 atrás de interfaces**, com implementações locais para o desenvolvimento e os testes: nenhum teste toca o tenant real.
