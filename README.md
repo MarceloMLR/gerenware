@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white">
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-512BD4">
   <img alt="C# 14" src="https://img.shields.io/badge/C%23-14-239120">
   <img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-10-512BD4">
   <img alt="EF Core" src="https://img.shields.io/badge/EF_Core-10-512BD4">
@@ -27,17 +27,20 @@
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white">
   <br>
   <img alt="Spec-Driven Development" src="https://img.shields.io/badge/Spec--Driven-OpenSpec-10B981">
-  <img alt="Claude Code" src="https://img.shields.io/badge/IA-Claude_Code-D97757">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-agente_de_IA-D97757?logo=claude&logoColor=white">
   <img alt="Testes" src="https://img.shields.io/badge/testes-2.800%2B-10B981">
 </p>
 
 <p align="center">
-  <img src="docs/imagens/cronograma.jpg" alt="Linha do tempo do cronograma de um projeto no GerenWare" width="900">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/imagens/cronograma-escuro.jpg">
+    <img src="docs/imagens/cronograma.jpg" alt="Linha do tempo do cronograma de um projeto no GerenWare" width="900">
+  </picture>
 </p>
 
 ## Sobre o projeto
 
-O GerenWare é um projeto pessoal de [Marcelo Ribeiro](https://github.com/MarceloMLR): uma plataforma para equipes de implantação e suporte que acompanham vários projetos de clientes ao mesmo tempo. Cada empresa tem a própria instalação, na própria nuvem, e entra com as contas do Microsoft 365 que já usa.
+O GerenWare é um projeto pessoal de [Marcelo Ribeiro](https://github.com/MarceloMLR): uma plataforma para equipes de implantação e suporte que acompanham vários projetos de clientes ao mesmo tempo. Cada empresa tem a própria instalação, na própria nuvem, e entra com as contas do Microsoft 365 que já usa. Funciona no computador e no celular, nos temas claro e escuro.
 
 Todas as telas e imagens deste repositório usam dados fictícios.
 
@@ -55,7 +58,7 @@ Sem um lugar único, ninguém responde com segurança o que está atrasado, quem
 
 ## O que o GerenWare faz
 
-| | |
+| Área | O que faz |
 | --- | --- |
 | **Meu trabalho** | Uma fila só, por urgência, com o que está atrasado, o que espera pela pessoa e o que vence hoje, de todos os projetos |
 | **Cronograma** | Fases, tarefas e marcos em dias úteis, com feriados calculados, dependências, caminho crítico, linha de base, folga, data-limite e projeção do atraso, numa Linha do tempo (Gantt) própria. Importa e exporta o XML do MS Project e exporta PDF e Excel |
@@ -79,12 +82,12 @@ Sem um lugar único, ninguém responde com segurança o que está atrasado, quem
   </tr>
   <tr>
     <td><img src="docs/imagens/carga-da-equipe.jpg" alt="Carga da equipe"><br><sub>Carga da equipe por semana</sub></td>
-    <td><img src="docs/imagens/cronograma-escuro.jpg" alt="Cronograma no tema escuro"><br><sub>Tema escuro</sub></td>
+    <td><img src="docs/imagens/horas-dos-projetos.jpg" alt="Horas dos projetos"><br><sub>Horas dos projetos, com o saldo de cada um</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="docs/imagens/celular.jpg" alt="GerenWare no celular" width="420"><br>
+  <img src="docs/imagens/celular.png" alt="GerenWare no celular: Meu trabalho e o quadro das tarefas" width="480"><br>
   <sub>No celular, para as tarefas do dia a dia</sub>
 </p>
 
@@ -97,12 +100,12 @@ O GerenWare foi desenvolvido com **Spec-Driven Development**, usando o [OpenSpec
 3. O agente implementa em fatias pequenas, com os testes de cada cenário, e abre o pull request.
 4. O pull request só entra com o build sem avisos, os testes, a formatação, o lint e as specs aprovados no CI, e com a revisão de Marcelo.
 
-| | |
+| Em números | |
 | --- | --- |
 | Decisões registradas (ADR) | 168, com as [principais](docs/adr/README.md#decisões-principais) num índice |
 | Mudanças entregues pelo OpenSpec | 148 |
 | Especificações (capacidades) | 34 |
-| Testes automatizados | mais de 2.800 (backend e telas) |
+| Testes automatizados | mais de 2.800, do backend e das telas |
 | Módulos do backend | 12 |
 
 ## Arquitetura
