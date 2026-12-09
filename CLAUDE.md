@@ -263,6 +263,6 @@ Desenvolvimento local com Docker (SQL Server), implementações locais de e-mail
 - Não usar App Roles do Entra para autorização (ADR-0006).
 - Não acessar o Microsoft 365 real nos testes (ADR-0056).
 - Não usar dados reais nem fixar nomes de empresa, cliente, fornecedor, pasta, modelo ou prazo no código (ADR-0002, ADR-0003).
-- Não usar recursos, contas ou tenant do empregador (ADR-0002).
+- Não usar recursos, contas ou tenant de terceiros (ADR-0002).
 - Não pular a revisão: publicação em produção só pelo workflow manual, depois de revisar o plano (ADR-0055).
 - Não trocar versões principais, inclusive a do OpenSpec CLI, sem pedir (ADR-0060).

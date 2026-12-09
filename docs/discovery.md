@@ -198,7 +198,7 @@ A pessoa da empresa entra com a conta Microsoft e cai em Meu trabalho, que mostr
 ### Regulatório e legal
 
 - LGPD: dados pessoais com anonimização a pedido e prazos de retenção configuráveis (ADR-0058). Os prazos padrão precisam ser validados por cada empresa com a assessoria jurídica.
-- Lei do Software (Lei nº 9.609/1998): o GerenWare é projeto pessoal, sem recursos do empregador (ADR-0002). Antes de oferecer o código a qualquer empresa, um advogado analisa o contrato de trabalho.
+- Titularidade do código: o GerenWare é projeto pessoal, sem recursos de terceiros (ADR-0002). Antes de licenciar ou vender o código, um advogado confere a titularidade.
 - Validade jurídica das assinaturas dos termos de aceite: a confirmar com advogado (ADR-0035, ADR-0129).
 
 ### Dados sensíveis e retenção

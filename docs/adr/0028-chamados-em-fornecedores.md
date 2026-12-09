@@ -8,7 +8,7 @@ decision-makers: Marcelo Ribeiro
 
 ## Contexto e problema
 
-No MVP, quando o problema depende de um fornecedor, quem atende registra dentro do nosso chamado o chamado aberto no fornecedor (número, data de abertura, status, link e observação). Os dois correm em paralelo: o nosso segue o fluxo normal, e o do fornecedor aparece na trilha de etapas, na linha do tempo, na lista e no filtro "Com fornecedor". Há mais de um fornecedor com o mesmo padrão de registro (por exemplo, Avalara e oobj), e um mesmo chamado pode ter chamados abertos em fornecedores diferentes. Pelos ADR-0002 e ADR-0003, nenhum fornecedor fica fixo no código. Como o status do lado do fornecedor se mantém atualizado?
+No MVP, quando o problema depende de um fornecedor, quem atende registra dentro do nosso chamado o chamado aberto no fornecedor (número, data de abertura, status, link e observação). Os dois correm em paralelo: o nosso segue o fluxo normal, e o do fornecedor aparece na trilha de etapas, na linha do tempo, na lista e no filtro "Com fornecedor". Há mais de um fornecedor com o mesmo padrão de registro, e um mesmo chamado pode ter chamados abertos em fornecedores diferentes. Pelos ADR-0002 e ADR-0003, nenhum fornecedor fica fixo no código. Como o status do lado do fornecedor se mantém atualizado?
 
 ## Fatores de decisão
 

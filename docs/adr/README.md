@@ -1,6 +1,6 @@
 # Registro de decisões (ADR)
 
-Decisões do FiscoProjects no formato MADR (ADR-0001), em português do Brasil. Leia o ADR antes de implementar ou alterar a área correspondente.
+Decisões do GerenWare (antes FiscoProjects) no formato MADR (ADR-0001), em português do Brasil. Leia o ADR antes de implementar ou alterar a área correspondente.
 
 Regras:
 
@@ -9,12 +9,37 @@ Regras:
 - Quando um ADR cita `claude/...` (por exemplo, `claude/custos-estimados.md`), o arquivo correspondente está em `docs/` (por exemplo, `docs/custos-estimados.md`). As citações ficam como foram aprovadas.
 - Os ADRs 0001 a 0073 foram decididos no discovery, de 13 a 17/10/2026, e movidos do projeto do Claude para este repositório no setup (ADR-0001). Os seguintes nascem durante a construção da v1.
 
+## Decisões principais
+
+Para conhecer o projeto sem ler todos os ADRs, comece por estes:
+
+| Área | ADR | Decisão |
+| --- | --- | --- |
+| Produto | [0003](0003-uma-instalacao-por-empresa.md) | Uma instalação por empresa, sem nada da empresa fixo no código |
+| Produto | [0004](0004-microsoft-365-nativo-atras-de-interfaces.md) | Microsoft 365 nativo, com e-mail e arquivos atrás de interfaces |
+| Arquitetura | [0047](0047-monolito-modular-com-clean-architecture.md) | Monolito modular com Clean Architecture em cada módulo |
+| Segurança | [0054](0054-autenticacao-bff-com-cookie.md) | Autenticação pelo padrão BFF, com cookie de sessão e sem token no navegador |
+| Segurança | [0043](0043-permissoes-no-projeto-e-no-cronograma.md) | Permissões pela relação da pessoa com o projeto |
+| Segurança | [0033](0033-senhas-dos-acessos-cifradas-com-data-protection.md) | Senhas dos acessos cifradas com o Data Protection |
+| Dados | [0039](0039-auditoria-automatica-de-alteracoes.md) | Auditoria automática de todas as alterações |
+| Dados | [0058](0058-dados-pessoais-anonimizacao-e-retencao.md) | Dados pessoais com anonimização e prazos de retenção (LGPD) |
+| Cronograma | [0018](0018-cronograma-em-dias-uteis-com-feriados.md) | Cronograma em dias úteis, com feriados calculados |
+| Cronograma | [0134](0134-linha-do-tempo-propria.md) | Linha do tempo (Gantt) própria, sem componente pago |
+| Cronograma | [0164](0164-o-que-ameaca-o-cronograma.md) | Chamados ligados ao cronograma e projeção do atraso |
+| Chamados | [0024](0024-fluxo-de-status-dos-chamados-em-tabela.md) | Fluxo de status dos chamados lido de tabela |
+| Avisos | [0036](0036-envio-de-email-pelo-graph-com-caixa-compartilhada.md) | E-mails pelo Microsoft Graph, com fila no banco |
+| Termos de aceite | [0129](0129-assinatura-eletronica-dos-termos.md) | Assinatura eletrônica por um provedor trocável |
+| Relatórios | [0165](0165-relatorio-de-status.md) | Relatório de status em PowerPoint e PDF |
+| Qualidade | [0056](0056-estrategia-de-testes.md) | Testes ligados às specs, com as permissões 100% cobertas |
+| Infraestrutura | [0053](0053-infraestrutura-como-codigo-com-terraform.md) | Infraestrutura como código com Terraform |
+| Entrega | [0125](0125-publicacao-em-producao.md) | Publicação em produção por versão, com as migrações no pipeline |
+
 ## Fundamentos, acesso e entrada
 
 | ADR | Título | Status | Data |
 | --- | --- | --- | --- |
 | [0001](0001-registrar-decisoes-em-adr.md) | Registrar as decisões do projeto em ADR (formato MADR) | aceita | 2026-10-13 |
-| [0002](0002-projeto-pessoal-sem-recursos-do-empregador.md) | Tratar o FiscoProjects como projeto pessoal, sem recursos do empregador | aceita | 2026-10-13 |
+| [0002](0002-projeto-pessoal.md) | Tratar o GerenWare como projeto pessoal | aceita | 2026-10-13 |
 | [0003](0003-uma-instalacao-por-empresa.md) | Uma instalação por empresa (single-tenant), sem nada da empresa fixo no código | aceita | 2026-10-13 |
 | [0004](0004-microsoft-365-nativo-atras-de-interfaces.md) | Microsoft 365 nativo, com e-mail e arquivos atrás de interfaces | aceita | 2026-10-13 |
 | [0005](0005-acesso-controlado-pelo-entra-com-criacao-no-primeiro-login.md) | Acesso controlado pelo Entra ID, com criação do usuário no primeiro login | aceita | 2026-10-13 |

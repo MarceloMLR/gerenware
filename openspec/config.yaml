@@ -3,7 +3,7 @@ schema: spec-driven
 context: |
   GerenWare — projetos, cronogramas e chamados da equipe em um só lugar, apoiado no Microsoft 365
   da empresa. Uma instalação por empresa (single-tenant, ADR-0003); projeto pessoal de Marcelo Ribeiro,
-  sem recursos do empregador (ADR-0002). Decisões em docs/adr/ (MADR); resumo em docs/discovery.md.
+  sem recursos de terceiros (ADR-0002). Decisões em docs/adr/ (MADR); resumo em docs/discovery.md.
 
   Capacidades v1: entrada e acesso (Entra ID, página própria, BFF); Meu trabalho (fila por urgência);
   projetos e clientes; cronograma (fases > tarefas e marcos, dias úteis com feriados, dependência
